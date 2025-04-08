@@ -31,7 +31,6 @@ const createVehicle = asyncHandler(async (req, res) => {
     price: 0,
     image: "/images/sample.jpg",
     brand: "sample brand",
-    category: "sample category",
     type: "Petrol",
     numReviews: 0,
     rating: 0,
@@ -51,7 +50,6 @@ const updateVehicle = asyncHandler(async (req, res) => {
     description,
     image,
     brand,
-    category,
     type,
     driven,
     passenger,
@@ -65,7 +63,6 @@ const updateVehicle = asyncHandler(async (req, res) => {
     vehicle.description = description;
     vehicle.image = image;
     vehicle.brand = brand;
-    vehicle.category = category;
     vehicle.type = type;
     vehicle.driven = driven;
     vehicle.passenger = passenger;

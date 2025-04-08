@@ -30,10 +30,10 @@ const vehicleSchema = mongoose.Schema(
       type: String,
       required: true,
     },
-    category: {
-      type: String,
-      required: true,
-    },
+    // category: {
+    //   type: String,
+    //   required: true,
+    // },
     type: {
       type: String,
       enum: ["Petrol", "Diesel", "Electric"],
